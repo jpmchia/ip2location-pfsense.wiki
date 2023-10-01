@@ -1,11 +1,11 @@
-## Components
+# Components
 
 The IP2Location pfSense package is comprised of two components. 
 
 1. pfSense dashboard widget 
 2. IP2Location backend service 
 
-###1. pfSense dashboard widget
+## 1. pfSense dashboard widget
 
 The dashboard widget is installed and run on a pfSense instance. Its purpose is to read the firewall's filter log at specified intervals, sending the log entries to the backend service for processing. The widget then receives the processed results from the backend service and displays them visually on a map.  
 
@@ -15,7 +15,7 @@ As the dashboard widget is responsible for reading the firewall logs, logs are o
 
 For continuous monitoring and capture of IP addresses, an additional service is required (currently under development), installed and run in the background on the pfSense host itself. 
 
-###2. IP2Location backend service
+## 2. IP2Location backend service
 
 The backend service is a separate service that may be installed and run on the pfSense host or preferably on a separate host. 
 
@@ -36,7 +36,7 @@ The backend service utilises Redis, the open-source key/pair in-memory database 
 
 ***
 
-###If a tree falls in the forest
+### If a tree falls in the forest
 
 _(As explained by ChatGPT)_
 
