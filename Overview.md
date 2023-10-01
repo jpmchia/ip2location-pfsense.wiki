@@ -11,8 +11,7 @@ The dashboard widget is installed and run on a pfSense instance. Its purpose is 
 
 Additionally, the widget allows for the exploration of specific IP addresses and the display of associated geolocation information retrieved from the IP2Location.io API. IP addresses may also be added to the "watch list" where they will be monitored for the number of hits or occurrences observed.  
 
-As the dashboard widget is responsible for reading the firewall logs, logs are only processed when the pfSense dashboard page is open in an active session on the pfSense instance. This design is intentional to keep the number of IP addresses processed to a minimum and follows the principles of _"don't ask don't tell"_ and the _"[if a tree falls in the forest](if-a-tree-falls-in-the-forest)"_... 
-
+As the dashboard widget is responsible for reading the firewall logs, logs are only processed when the pfSense dashboard page is open in an active session on the pfSense instance. This design is intentional to keep the number of IP addresses processed to a minimum and follows the principles of _"don't ask don't tell"_ and the _"[if a tree falls in the forest](#if-a-tree-falls-in-the-forest)"_... 
 For continuous monitoring and capture of IP addresses, an additional service is required (currently under development), installed and run in the background on the pfSense host itself. 
 
 ## 2. IP2Location backend service
