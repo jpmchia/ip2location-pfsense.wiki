@@ -22,7 +22,7 @@ pfSense dashboard widget and backend service for displaying live IP geolocation 
 
 <img src="https://github.com/jpmchia/IP2Location-pfSense/blob/e1156d594e6e0e71c3cab91124f874811b4b3029/contrib/screenshots/Screenshot1.png?raw=true" width="95%">
 
-
+<hr>
 
 ## WIP features (part implemented)
 * Backend service standalone mode, allowing monitoring of service's host network traffic without pfSense
