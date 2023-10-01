@@ -17,13 +17,15 @@ pfSense dashboard widget and backend service for displaying live IP geolocation 
 * Frequency of updates, number of log entries, API calls and cache duration configurable
 * Support for SSL / TLS and backend secured with configurable API keys
 
-### WIP features (part implemented)
-* Backend service standalone mode, allowing monitoring of service's host network traffic without pfSense
-* Configurable map tile providers for Leaflet.js
-* Additional UI for cache monitoring and hit rates, plus configuration of limits
-* Support for multiple pfSense hosts
 
 <hr>
 
 <img src="https://github.com/jpmchia/IP2Location-pfSense/blob/e1156d594e6e0e71c3cab91124f874811b4b3029/contrib/screenshots/Screenshot1.png?raw=true" width="95%">
 
+
+
+## WIP features (part implemented)
+* Backend service standalone mode, allowing monitoring of service's host network traffic without pfSense
+* Configurable map tile providers for Leaflet.js
+* Additional UI for cache monitoring and hit rates, plus configuration of limits
+* Support for multiple pfSense hosts
