@@ -24,7 +24,8 @@ pfSense dashboard widget and backend service for displaying live IP geolocation 
 
 <hr>
 
-## WIP features (part implemented)
+## WIP features 
+(part implemented and planned features)
 * Backend service standalone mode, allowing monitoring of service's host network traffic without pfSense
 * Configurable map tile providers for Leaflet.js
 * Additional UI for cache monitoring and hit rates, plus configuration of limits
