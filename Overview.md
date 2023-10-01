@@ -18,18 +18,18 @@ For continuous monitoring and capture of IP addresses, an additional service is 
 
 The backend service is a separate service that may be installed and run on the pfSense host or preferably on a separate host. 
 
-**Pre-requisites**
+## **Pre-requisites**
 
-**IP2Location.io API account**
+### **IP2Location.io API account**
 The geolocation and additional details associated with an IP address are obtained from the IP2Location.io API service. You can set up an account for free by visiting [https://www.ip2location.io/](https://www.ip2location.io/). 
 
-**Host OS**
+### **Host OS**
 The service is written in Go and is therefore able to be compiled and run on any OS that supports Go lang. Precompiled binaries are provided for Linux and Windows. A precompiled package for pfSense FreeBSD is coming soon. 
 
-**Secure communication with the pfSense**
+### **Secure communication with the pfSense**
 The host must be reachable from the pfSense instance via TCP port 9999 (which is configurable) and as communication with the service is secured using SSL/TLS, the hostname of the host must be resolvable and match the hostname specified by a valid SSL certificate. If generating a self-signed certificate (refer to the installation instructions), the hostname or IP address of the service's host must be specified when creating the self-signed certificate.
 
-**Redis cache**
+### **Redis cache**
 The backend service utilises Redis, the open-source key/pair in-memory database for the persistence of IP addresses and geolocation information retrieved from the IP2Location.io API service. The Redis instance may be run on the same host as the backend service or may be run on any host that is reachable by the backend service. Additionally, an existing installation of Redis or Redis cluster may be used, provided the Redis JSON module is installed and configured. For further information on the installation and configuration of Redis, please refer to [https://redis.io/docs/getting-started/installation/](`https://redis.io/docs/getting-started/installation/`).
 
 
