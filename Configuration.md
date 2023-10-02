@@ -35,8 +35,6 @@ Refer to docs/CONFIGURATION.md for configuration options. To generate a sample c
 | ip2api.max_perhour<br />IP2L_IP2API_MAX_PERHOUR     |      | (int) Similarly, if set this limit will apply per hour, if lower than both the number of prorated calls per day or per month. Hourly counts are reset on the hour - e.g. xx:00. |                             |
 | ip2api.counters_file<br />IP2L_IP2API_COUNTERS_FILE |      | (string) the path and filename to maintain counts. If this file is missing or deleted, all counters will be reset. | ./counters.yaml             |
 |                                                     |      |                                                              |                             |
-----------------------
-
 |                                                     |                                   | ** Service related settings **                               |                             |
 | service.bind_host<br /><br />IP2L_SERVICE_BIND_HOST |                                   | (string) the IP address on the host to bind to. if bound to 127.0.0.1 the service will only be accessible to the host unless using a reverse proxy to allow communication with the pfSense host. May be set to 127.0.0.1 if runing on the pfSense host. | 0.0.0.0                     |
 | service.bind_port<br />IP2L_SERVICE_BIND_PORT       |                                   | (string) TCP port number to serve HTTP API requests requests and HTTP pages. | 9999                        |
