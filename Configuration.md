@@ -1,3 +1,21 @@
+## Configuration
+
+The dashboard widget requires details of the backend service to be configured. Navigate to the pfSense dashboard, and click the "Settings" button icon in the top-right of the widget's panel. Enter in the base URL of backend service, including the port. By default, the port is configured to run on 9999. If you are running the backend on the pfSense host itself the URL would be http://localhost:9999. If the backend service is running on a different host, enter the hostname or IP address of the host. For SSL / TLS support, enter the URL with the https protocol (refer to the backend service configuration section for Furter details).
+
+If you have changed any of the endpoint paths in the backend service configuration, ensure that these are reflected in the widget configuration. 
+The widget requires the API key for the backend service. Please note that this is NOT the token issued by IP2Location.io, but the API key configured in the backend service.
+
+You may limit the number of log entries processed by the widget/backend service by entering a value in the "Number of entries" field. The default is 500. Additionally, you may specify the time period of the log entries to process, by entering the number of seconds in the past to process. The default is 90 seconds. Adjust these values to suit your network usage and environment. The widget will send [ x ] number of entries or [ x ] seconds of entries, whichever is reached first. It is also possible to limit the entries by interface and action type. By default, all interfaces and action types are processed. The widget reuses the same logic applied by the standard pfSense dashboard widget for filtering log entries.
+
+Finally, the frequency of updates can be configured. The default is 15 seconds. This value specifies the number of seconds between the widget sending a request to the backend service for updated geolocation information and the widget updating the dashboard with the response.
+
+Refer to docs/CONFIGURATION.md for configuration options. To generate a sample configuration file as a starting point run:
+```
+./bin/ip2location-pfsense config create
+```
+
+
+
 | Option<br />(ENV setting)                           |      | Desecrption                                                  | Default                     |
 | --------------------------------------------------- | ---- | ------------------------------------------------------------ | --------------------------- |
 |                                                     |      | **General service settings**                                 |                             |
