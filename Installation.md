@@ -8,6 +8,6 @@ The backend service can be run on any platform and OS that supports Go, such as 
 
 The service also requires either Redis Stack or Redis server with Redis JSON module installed. Refer to https://redis.io/download/ for available options. It may be hosted on the same host as the backend-service, an existing instance, or a new instance on a different host. 
 
-Please note that TLS / SSL support is not yet completed, so requests / repsonses between the service, pfSense and Redis are not encrypted and therefore it is recommended that either all three are deployed to the same host, or they are deployed on hosts within a private network. 
+It is possible to deploy both the Redis cache and the backend service to the same host and also possible to install them on the pfSense itself, they should however be deployed to hosts connected in some way to the pfSense, preferably within a private network with external connectivity to the internet. 
 
 
